@@ -1,0 +1,437 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>De_mo</RootNamespace>
+    <AssemblyName>De_mo</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.10, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.9.0.10\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Services" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.10, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.9.0.10\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=9.0.0.10, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.9.0.10\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.10, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.9.0.10\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormInfoKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormInfoKhachHang.Designer.cs">
+      <DependentUpon>FormInfoKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormInfoNguonHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormInfoNguonHang.Designer.cs">
+      <DependentUpon>FormInfoNguonHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormKhachHang.Designer.cs">
+      <DependentUpon>FormKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormNguonHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormNguonHang.Designer.cs">
+      <DependentUpon>FormNguonHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormThemKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormThemKhachHang.Designer.cs">
+      <DependentUpon>FormThemKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormThemNguonHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormThemNguonHang.Designer.cs">
+      <DependentUpon>FormThemNguonHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormThongKeCustomerY2K.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormThongKeCustomerY2K.Designer.cs">
+      <DependentUpon>FormThongKeCustomerY2K.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormThongKeSupplierY2K.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormDoiTac\FormThongKeSupplierY2K.Designer.cs">
+      <DependentUpon>FormThongKeSupplierY2K.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormMain\FormMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormMain\FormMenu.Designer.cs">
+      <DependentUpon>FormMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormEmployee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormEmployee.Designer.cs">
+      <DependentUpon>FormEmployee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormThongKeEmployeesY2K.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormThongKeEmployeesY2K.Designer.cs">
+      <DependentUpon>FormThongKeEmployeesY2K.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormInfoTransaction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormInfoTransaction.Designer.cs">
+      <DependentUpon>FormInfoTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormNhap.Designer.cs">
+      <DependentUpon>FormNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormThongKeTransactionsY2K.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormThongKeTransactionsY2K.Designer.cs">
+      <DependentUpon>FormThongKeTransactionsY2K.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormXuat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormXuat.Designer.cs">
+      <DependentUpon>FormXuat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Kho\FormDanhSachKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Kho\FormDanhSachKho.Designer.cs">
+      <DependentUpon>FormDanhSachKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormTaoPhieuNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormTaoPhieuNhap.Designer.cs">
+      <DependentUpon>FormTaoPhieuNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormTaoPhieuXuat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhapXuat\FormTaoPhieuXuat.Designer.cs">
+      <DependentUpon>FormTaoPhieuXuat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Kho\FormTaoKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Kho\FormTaoKho.Designer.cs">
+      <DependentUpon>FormTaoKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Kho\FormThongKeWarehouseY2K.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Kho\FormThongKeWarehouseY2K.Designer.cs">
+      <DependentUpon>FormThongKeWarehouseY2K.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\SanPham\FormProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\SanPham\FormProducts.Designer.cs">
+      <DependentUpon>FormProducts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\SanPham\FormThemProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\SanPham\FormThemProducts.Designer.cs">
+      <DependentUpon>FormThemProducts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\SanPham\FormThongKeProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\SanPham\FormThongKeProducts.Designer.cs">
+      <DependentUpon>FormThongKeProducts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\SanPham\FormXemProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\SanPham\FormXemProducts.Designer.cs">
+      <DependentUpon>FormXemProducts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modal\Enums\EmployeePosition.cs" />
+    <Compile Include="Modal\Interfaces\IIO.cs" />
+    <Compile Include="Modal\Manager\LinhTinh.cs" />
+    <Compile Include="Modal\Manager\ParseManager.cs" />
+    <Compile Include="Modal\Manager\PersonManager.cs" />
+    <Compile Include="Modal\Enums\BehaviorTag.cs" />
+    <Compile Include="Modal\Enums\CountryOfOrigin.cs" />
+    <Compile Include="Modal\Enums\Gender.cs" />
+    <Compile Include="Modal\Enums\ProductType.cs" />
+    <Compile Include="Modal\Enums\Unit.cs" />
+    <Compile Include="Modal\Interfaces\IHasAvatar.cs" />
+    <Compile Include="Modal\Interfaces\IIdentifiable.cs" />
+    <Compile Include="FormChuongTrinh\Brainrot\FormBrainrot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Brainrot\FormBrainrot.Designer.cs">
+      <DependentUpon>FormBrainrot.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormMain\FormDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormMain\FormDangNhap.Designer.cs">
+      <DependentUpon>FormDangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormHuongDanDangKy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormHuongDanDangKy.Designer.cs">
+      <DependentUpon>FormHuongDanDangKy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Kho\FormInventoryItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Kho\FormInventoryItems.Designer.cs">
+      <DependentUpon>FormInventoryItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormProfile.Designer.cs">
+      <DependentUpon>FormProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormDangKy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\FormNhanVien\FormDangKy.Designer.cs">
+      <DependentUpon>FormDangKy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modal\Data\FileStorage.cs" />
+    <Compile Include="Modal\hang\Product.cs" />
+    <Compile Include="Modal\Manager\InventoryManager.cs" />
+    <Compile Include="Modal\Person\Customer.cs" />
+    <Compile Include="Modal\Person\Employee.cs" />
+    <Compile Include="Modal\Person\Person.cs" />
+    <Compile Include="Modal\Person\Supplier.cs" />
+    <Compile Include="Modal\SingleTon\Singleton.cs" />
+    <Compile Include="Modal\store\InventoryItem.cs" />
+    <Compile Include="Modal\store\Warehouse.cs" />
+    <Compile Include="Modal\TRANSACTION\ExportTransaction.cs" />
+    <Compile Include="Modal\TRANSACTION\ImportTransaction.cs" />
+    <Compile Include="Modal\TRANSACTION\Transaction.cs" />
+    <Compile Include="FormChuongTrinh\Kho\FormInventoryItemInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Kho\FormInventoryItemInfo.Designer.cs">
+      <DependentUpon>FormInventoryItemInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Brainrot\SkibidaSigmaRizzOhioLilYoungDaBoi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormChuongTrinh\Brainrot\SkibidaSigmaRizzOhioLilYoungDaBoi.Designer.cs">
+      <DependentUpon>SkibidaSigmaRizzOhioLilYoungDaBoi.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="FormChuongTrinh\Brainrot\FormBrainrot.resx">
+      <DependentUpon>FormBrainrot.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormMain\FormDangNhap.resx">
+      <DependentUpon>FormDangNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormDoiTac\FormInfoKhachHang.resx">
+      <DependentUpon>FormInfoKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormDoiTac\FormInfoNguonHang.resx">
+      <DependentUpon>FormInfoNguonHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormDoiTac\FormKhachHang.resx">
+      <DependentUpon>FormKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormDoiTac\FormNguonHang.resx">
+      <DependentUpon>FormNguonHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormDoiTac\FormThemKhachHang.resx">
+      <DependentUpon>FormThemKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormDoiTac\FormThemNguonHang.resx">
+      <DependentUpon>FormThemNguonHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormMain\FormMenu.resx">
+      <DependentUpon>FormMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormNhanVien\FormEmployee.resx">
+      <DependentUpon>FormEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormNhanVien\FormHuongDanDangKy.resx">
+      <DependentUpon>FormHuongDanDangKy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormNhapXuat\FormInfoTransaction.resx">
+      <DependentUpon>FormInfoTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormNhapXuat\FormTaoPhieuXuat.resx">
+      <DependentUpon>FormTaoPhieuXuat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormNhapXuat\FormXuat.resx">
+      <DependentUpon>FormXuat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\Kho\FormDanhSachKho.resx">
+      <DependentUpon>FormDanhSachKho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\Kho\FormInventoryItems.resx">
+      <DependentUpon>FormInventoryItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormNhanVien\FormProfile.resx">
+      <DependentUpon>FormProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormNhanVien\FormDangKy.resx">
+      <DependentUpon>FormDangKy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\Kho\FormInventoryItemInfo.resx">
+      <DependentUpon>FormInventoryItemInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormNhapXuat\FormNhap.resx">
+      <DependentUpon>FormNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\FormNhapXuat\FormTaoPhieuNhap.resx">
+      <DependentUpon>FormTaoPhieuNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\Kho\FormTaoKho.resx">
+      <DependentUpon>FormTaoKho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\SanPham\FormProducts.resx">
+      <DependentUpon>FormProducts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\SanPham\FormThemProducts.resx">
+      <DependentUpon>FormThemProducts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\SanPham\FormThongKeProducts.resx">
+      <DependentUpon>FormThongKeProducts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\SanPham\FormXemProducts.resx">
+      <DependentUpon>FormXemProducts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChuongTrinh\Brainrot\SkibidaSigmaRizzOhioLilYoungDaBoi.resx">
+      <DependentUpon>SkibidaSigmaRizzOhioLilYoungDaBoi.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\packages.config" />
+    <None Include="Properties\DataSources\BstUser.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

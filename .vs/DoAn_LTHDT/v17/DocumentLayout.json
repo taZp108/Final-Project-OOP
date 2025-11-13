@@ -1,0 +1,516 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|d:\\b\u00E0i t\u1EADp\\doancuoiki-master\\doancuoiki-master\\de_mo\\formchuongtrinh\\formmain\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\formmain\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|d:\\b\u00E0i t\u1EADp\\doancuoiki-master\\doancuoiki-master\\de_mo\\formchuongtrinh\\formmain\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\formmain\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|d:\\b\u00E0i t\u1EADp\\doancuoiki-master\\doancuoiki-master\\de_mo\\formchuongtrinh\\formmain\\formmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\formmain\\formmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|d:\\b\u00E0i t\u1EADp\\doancuoiki-master\\doancuoiki-master\\de_mo\\formchuongtrinh\\formmain\\formmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\formmain\\formmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|d:\\b\u00E0i t\u1EADp\\doancuoiki-master\\doancuoiki-master\\de_mo\\modal\\interfaces\\iio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\interfaces\\iio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\interfaces\\iidentifiable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\interfaces\\iidentifiable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\interfaces\\ihasavatar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\interfaces\\ihasavatar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\enums\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\enums\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\enums\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\enums\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\enums\\employeeposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\enums\\employeeposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\enums\\countryoforigin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\enums\\countryoforigin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\enums\\behaviortag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\enums\\behaviortag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\formchuongtrinh\\kho\\formthongkewarehousey2k.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\kho\\formthongkewarehousey2k.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\formchuongtrinh\\kho\\formthongkewarehousey2k.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\kho\\formthongkewarehousey2k.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\manager\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\manager\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\bin\\Debug\\Data\\inventory_data_ultra.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:De_mo\\bin\\Debug\\Data\\inventory_data_ultra.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\bin\\Debug\\test.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:De_mo\\bin\\Debug\\test.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\data\\filestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\data\\filestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\store\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\store\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\modal\\store\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\modal\\store\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\formchuongtrinh\\kho\\forminventoryitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\kho\\forminventoryitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\formchuongtrinh\\kho\\forminventoryitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\kho\\forminventoryitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\formchuongtrinh\\kho\\forminventoryiteminfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\kho\\forminventoryiteminfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\formchuongtrinh\\kho\\formdanhsachkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\kho\\formdanhsachkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\formchuongtrinh\\kho\\formdanhsachkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\kho\\formdanhsachkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\de_mo\\formchuongtrinh\\kho\\formthongkewarehousey2k.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414B2ACD-DF9A-4924-BCB4-F60C21FE44B9}|De_mo\\LTHDT.csproj|solutionrelative:de_mo\\formchuongtrinh\\kho\\formthongkewarehousey2k.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 5,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2100233560:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormDangNhap.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\FormMain\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\FormMain\\FormDangNhap.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\FormMain\\FormDangNhap.cs",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\FormMain\\FormDangNhap.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAIA0wNAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:49:36.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\FormMain\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\FormMain\\FormDangNhap.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\FormMain\\FormDangNhap.cs [Design]",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\FormMain\\FormDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:49:35.878Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormMenu.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\FormMain\\FormMenu.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\FormMain\\FormMenu.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\FormMain\\FormMenu.cs",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\FormMain\\FormMenu.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAkwLIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:49:26.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormMenu.cs [Design]",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\FormMain\\FormMenu.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\FormMain\\FormMenu.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\FormMain\\FormMenu.cs [Design]",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\FormMain\\FormMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:49:24.305Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IIO.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Interfaces\\IIO.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Interfaces\\IIO.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Interfaces\\IIO.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Interfaces\\IIO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:51:12.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IHasAvatar.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Interfaces\\IHasAvatar.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Interfaces\\IHasAvatar.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Interfaces\\IHasAvatar.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Interfaces\\IHasAvatar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:51:06.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Unit.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\Unit.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Enums\\Unit.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\Unit.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Enums\\Unit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:51:00.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductType.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\ProductType.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Enums\\ProductType.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\ProductType.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Enums\\ProductType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:50:57.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\Gender.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Enums\\Gender.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\Gender.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Enums\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:50:54.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeePosition.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\EmployeePosition.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Enums\\EmployeePosition.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\EmployeePosition.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Enums\\EmployeePosition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:50:51.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CountryOfOrigin.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\CountryOfOrigin.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Enums\\CountryOfOrigin.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\CountryOfOrigin.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Enums\\CountryOfOrigin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:50:39.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BehaviorTag.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\BehaviorTag.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Enums\\BehaviorTag.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Enums\\BehaviorTag.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Enums\\BehaviorTag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:50:39.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "test.json",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\bin\\Debug\\test.json",
+              "RelativeDocumentMoniker": "De_mo\\bin\\Debug\\test.json",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\bin\\Debug\\test.json",
+              "RelativeToolTip": "De_mo\\bin\\Debug\\test.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-13T07:16:03.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Program.cs",
+              "RelativeDocumentMoniker": "De_mo\\Program.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Program.cs",
+              "RelativeToolTip": "De_mo\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:12:33.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IIdentifiable.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Interfaces\\IIdentifiable.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Interfaces\\IIdentifiable.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Interfaces\\IIdentifiable.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Interfaces\\IIdentifiable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:51:09.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "inventory_data_ultra.json",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\bin\\Debug\\Data\\inventory_data_ultra.json",
+              "RelativeDocumentMoniker": "De_mo\\bin\\Debug\\Data\\inventory_data_ultra.json",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\bin\\Debug\\Data\\inventory_data_ultra.json",
+              "RelativeToolTip": "De_mo\\bin\\Debug\\Data\\inventory_data_ultra.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF3IBgABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-13T06:59:55.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FileStorage.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Data\\FileStorage.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Data\\FileStorage.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Data\\FileStorage.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Data\\FileStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T06:01:51.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Manager\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\Manager\\InventoryManager.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\Manager\\InventoryManager.cs",
+              "RelativeToolTip": "De_mo\\Modal\\Manager\\InventoryManager.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:37:00.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormThongKeWarehouseY2K.cs [Design]",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.cs [Design]",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:08:13.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormThongKeWarehouseY2K.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.cs",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAIwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:08:22.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InventoryItem.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\store\\InventoryItem.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\store\\InventoryItem.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\store\\InventoryItem.cs",
+              "RelativeToolTip": "De_mo\\Modal\\store\\InventoryItem.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:53:12.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Warehouse.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\store\\Warehouse.cs",
+              "RelativeDocumentMoniker": "De_mo\\Modal\\store\\Warehouse.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\Modal\\store\\Warehouse.cs",
+              "RelativeToolTip": "De_mo\\Modal\\store\\Warehouse.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwC0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:07:48.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormInventoryItems.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormInventoryItems.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\Kho\\FormInventoryItems.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormInventoryItems.cs",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\Kho\\FormInventoryItems.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAYwPgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:08:58.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormInventoryItems.cs [Design]",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormInventoryItems.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\Kho\\FormInventoryItems.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormInventoryItems.cs [Design]",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\Kho\\FormInventoryItems.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:08:47.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FormDanhSachKho.cs [Design]",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormDanhSachKho.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\Kho\\FormDanhSachKho.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormDanhSachKho.cs [Design]",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\Kho\\FormDanhSachKho.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:09:54.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FormDanhSachKho.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormDanhSachKho.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\Kho\\FormDanhSachKho.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormDanhSachKho.cs",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\Kho\\FormDanhSachKho.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAewLoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:09:56.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormInventoryItemInfo.cs [Design]",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormInventoryItemInfo.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\Kho\\FormInventoryItemInfo.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormInventoryItemInfo.cs [Design]",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\Kho\\FormInventoryItemInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:10:12.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FormThongKeWarehouseY2K.Designer.cs",
+              "DocumentMoniker": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.Designer.cs",
+              "RelativeDocumentMoniker": "De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.Designer.cs",
+              "ToolTip": "D:\\B\u00E0i T\u1EADp\\DoAnCuoiKi-master\\DoAnCuoiKi-master\\De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.Designer.cs",
+              "RelativeToolTip": "De_mo\\FormChuongTrinh\\Kho\\FormThongKeWarehouseY2K.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:08:15.239Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 5,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 5,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

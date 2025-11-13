@@ -1,0 +1,44 @@
+﻿[
+  {
+    "ID": 1,
+    "Product": {
+      "Id": 1,
+      "Name": "sda",
+      "Type": 2,
+      "UnitPrice": 1212.0,
+      "Description": "dádsad",
+      "Origin": 1,
+      "UnitProduct": 2,
+      "Avatar": null
+    },
+    "Quantity": 15,
+    "TotalPrice": 18180.0,
+    "ProductName": "sda",
+    "ProductType": 2,
+    "ProductUnitPrice": 1212.0,
+    "ProductOrigin": 1,
+    "ProductUnit": 2,
+    "ProductDescription": "dádsad"
+  },
+  {
+    "ID": 2,
+    "Product": {
+      "Id": 4,
+      "Name": "sdfsafa",
+      "Type": 2,
+      "UnitPrice": 1212.0,
+      "Description": "dádssfafad",
+      "Origin": 1,
+      "UnitProduct": 2,
+      "Avatar": null
+    },
+    "Quantity": 20,
+    "TotalPrice": 24240.0,
+    "ProductName": "sdfsafa",
+    "ProductType": 2,
+    "ProductUnitPrice": 1212.0,
+    "ProductOrigin": 1,
+    "ProductUnit": 2,
+    "ProductDescription": "dádssfafad"
+  }
+]

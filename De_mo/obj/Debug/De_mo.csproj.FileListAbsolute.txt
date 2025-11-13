@@ -1,0 +1,99 @@
+C:\Users\khoi\source\repos\De_mo\De_mo\bin\Debug\De_mo.exe.config
+C:\Users\khoi\source\repos\De_mo\De_mo\bin\Debug\De_mo.exe
+C:\Users\khoi\source\repos\De_mo\De_mo\bin\Debug\De_mo.pdb
+C:\Users\khoi\source\repos\De_mo\De_mo\obj\Debug\De_mo.csproj.AssemblyReference.cache
+C:\Users\khoi\source\repos\De_mo\De_mo\obj\Debug\De_mo.Properties.Resources.resources
+C:\Users\khoi\source\repos\De_mo\De_mo\obj\Debug\De_mo.csproj.GenerateResource.cache
+C:\Users\khoi\source\repos\De_mo\De_mo\obj\Debug\De_mo.csproj.CoreCompileInputs.cache
+C:\Users\khoi\source\repos\De_mo\De_mo\obj\Debug\De_mo.exe
+C:\Users\khoi\source\repos\De_mo\De_mo\obj\Debug\De_mo.pdb
+C:\Users\khoi\source\repos\De_mo\De_mo\obj\Debug\De_mo.Form1.resources
+C:\Users\khoi\source\repos\De_mo\De_mo\obj\Debug\De_mo.Form2.resources
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\bin\Debug\De_mo.exe.config
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\bin\Debug\De_mo.exe
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\bin\Debug\De_mo.pdb
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.csproj.AssemblyReference.cache
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.Properties.Resources.resources
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.csproj.GenerateResource.cache
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.exe
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.pdb
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.FormMain.resources
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.FormDangNhap.resources
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.FormProfile.resources
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.FormHuongDanDangKy.resources
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.FormDangKy.resources
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\bin\Debug\Interop.WMPLib.dll
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\Interop.WMPLib.dll
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.csproj.ResolveComReference.cache
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.FormBrainrot.resources
+C:\Users\ASUS\Documents\Zalo Received Files\De_mo\De_mo\obj\Debug\De_mo.SkibidaSigmaRizzOhioLilYoungDaBoi.resources
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\bin\Debug\De_mo.exe.config
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\bin\Debug\De_mo.exe
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\bin\Debug\De_mo.pdb
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\bin\Debug\Interop.WMPLib.dll
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.csproj.AssemblyReference.cache
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\Interop.WMPLib.dll
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.csproj.ResolveComReference.cache
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.FormBrainrot.resources
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.FormDangNhap.resources
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.FormHuongDanDangKy.resources
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.FormProfile.resources
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.FormMain.resources
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.FormDangKy.resources
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.Properties.Resources.resources
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.SkibidaSigmaRizzOhioLilYoungDaBoi.resources
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.csproj.GenerateResource.cache
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.exe
+C:\Users\ASUS\Documents\Zalo Received Files\DoAnCuoiKy\De_mo\obj\Debug\De_mo.pdb
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.csproj.AssemblyReference.cache
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\Interop.WMPLib.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\AxInterop.WMPLib.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.csproj.ResolveComReference.cache
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.FormBrainrot.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.FormDangNhap.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.FormHuongDanDangKy.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.FormProducts.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.FormProfile.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.FormMain.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.FormDangKy.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.Properties.Resources.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.SkibidaSigmaRizzOhioLilYoungDaBoi.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.csproj.GenerateResource.cache
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.csproj.CoreCompileInputs.cache
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.exe
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.pdb
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\De_mo.exe.config
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\De_mo.exe
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\De_mo.pdb
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Buffers.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.IO.Pipelines.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Memory.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Numerics.Vectors.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Text.Encodings.Web.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Text.Json.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.ValueTuple.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Buffers.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.IO.Pipelines.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Memory.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Numerics.Vectors.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Text.Encodings.Web.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Text.Json.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\System.ValueTuple.xml
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\Interop.WMPLib.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\bin\Debug\AxInterop.WMPLib.dll
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.csproj.Up2Date
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.ProductInfo.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.FormEmployee.resources
+D:\Bài Tập\DoAnCuoiKi-master\DoAnCuoiKi-master\De_mo\obj\Debug\De_mo.EmployeeInfo.resources
